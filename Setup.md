@@ -140,12 +140,63 @@ and edit `.env` according to your needs.
 Development:
 
 ```
+# sites/public workdir
 yarn run dev
 ```
 
 Production:
 
 ```
+# sites/public workdir
+yarn run build && yarn run export
+```
+
+directory `out/` now contains the statically built page.
+
+
+# Partners portal
+
+## Requirements
+
+- running NestJS backend on `localhost:3100`
+
+## Install dependencies
+
+1. Install project dependencies
+
+```
+cd sites/partners && yarn install
+```
+
+## Configure environment 
+1 . Define environment variables for local based on a provided template:
+
+```
+# sites/partners workdir
+cp .env.template .env
+```
+
+and edit `.env` according to your needs.
+   
+| Name             | Description                                                                              | Default               | Type   |
+|------------------|------------------------------------------------------------------------------------------|-----------------------|--------|
+| BACKEND_API_BASE | URL pointing to a working NestJS bloom server (no trailing slash)                        | http://localhost:3100 | string |
+| NEXTJS_PORT      | Defines port number the server will listen to for incoming connections                   | 3001                  | number |
+| LISTINGS_QUERY   | Value specifying what path to use to fetch listings at build time for static serving (?) | /listings             | string |
+
+## Running the server
+
+Development:
+
+```
+# sites/partners workdir
+yarn run dev
+```
+
+Production:
+
+```
+# sites/partners workdir
 yarn run build && yarn run export
 ```
 
