@@ -5,40 +5,42 @@
 
 1. Install Node.js 12.x and Yarn package manager:
 
-   ```bash
-   brew install node@12. yarn
-   ```
+```bash
+brew install node@12. yarn
+```
 
 2. Install redis by following the instructions [here](https://gist.github.com/tomysmile/1b8a321e7c58499ef9f9441b2faa0aa8).
 3. Install Postgres 12 DB: 
 
-   ```
-   brew install postgresql@12
-   ```
+```
+brew install postgresql@12
+```
 
-   and create a new database called `bloom`.
+and create a new database called `bloom`.
 
-   ```bash
-   psql -c 'CREATE DATABASE bloom;`
-   ```
+```bash
+psql -c 'CREATE DATABASE bloom;`
+```
 4. Clone this repository:
-   ```
-   git clone https://github.com/bloom-housing/bloom.git
-   ```
+
+```
+git clone https://github.com/bloom-housing/bloom.git
+```
 
 5. Install project dependencies
-   ```
-   cd backend/core && yarn install
-   ```
+
+```
+cd backend/core && yarn install
+```
 ## Configure environment 
 1 . Define environment variables for local based on a provided template:
 
-   ```
-   # backend/core workdir
-   cp .env.template .env
-   ```
+```
+# backend/core workdir
+cp .env.template .env
+```
 
-   and edit `.env` according to your needs.
+and edit `.env` according to your needs.
    
 | Name               | Description                                                                                                                                | Default                                               | Type                          |
 |--------------------|--------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|-------------------------------|
@@ -97,3 +99,54 @@ Go to `localhost:3100/docs` page and see if you can e.g. log in using `/auth/log
 To play with other endpoints that require authentication copy paste the access token from the response to above query into the "Authorize" popup at the top of the page. 
 
 
+# Public site
+
+## Requirements
+
+- running NestJS backend on `localhost:3100`
+
+## Install dependencies
+
+1. Install project dependencies
+
+```
+cd sites/public && yarn install
+```
+
+## Configure environment 
+1 . Define environment variables for local based on a provided template:
+
+```
+# sites/public workdir
+cp .env.template .env
+```
+
+and edit `.env` according to your needs.
+   
+| Name                          | Description                                                                                                                                                                                           | Default                                                                                                                   | Type                                   |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|----------------------------------------|
+| BACKEND_API_BASE              | URL pointing to a working NestJS bloom server (no trailing slash)                                                                                                                                     | http://localhost:3100                                                                                                     | string                                 |
+| LISTINGS_QUERY                | Value specifying what path to use to fetch listings at build time for static serving                                                                                                                  | /listings                                                                                                                 | string                                 |
+| HOUSING_COUNSELOR_SERVICE_URL | TODO                                                                                                                                                                                                  | https://housing.sfgov.org/assets/housing_counselors-7b0f260dac22dfa20871edd36135b62f1a25a9dad78faf2cf8e8e2514b80cf61.json | string                                 |
+| NEXTJS_PORT                   | Defines port number the server will listen to for incoming connections                                                                                                                                | 3000                                                                                                                      | number                                 |
+| MAPBOX_TOKEN                  | Mapbox access token used for interacting with maps. See more documentation [here](https://docs.mapbox.com/help/getting-started/access-tokens/)                                                        | redis://127.0.0.1:6379/0                                                                                                  | string                                 |
+| LANGUAGES                     | Controls what languages Next will try to render on the page                                                                                                                                           | en,es,zh,vi                                                                                                               | string                                 |
+| IDLE_TIMEOUT                  | TODO is it used anywhere?                                                                                                                                                                             |                                                                                                                           | number                                 |
+| COUNTY_CODE                   | Defines an identifier this site will send along with XHR requests for the backend to identify is as an appropriate county. At the moment affects only copy of the emails that are sent backend side.  | Alameda                                                                                                                   | "Alameda" \| "San Jose" \| "San Mateo" |
+| GTM_KEY                       | Refer to [analytics docs](https://github.com/bloom-housing/bloom/blob/master/docs/Analytics.md)                                                                                                       | GTM-KF22FJP                                                                                                               | string                                 |
+
+## Running the server
+
+Development:
+
+```
+yarn run dev
+```
+
+Production:
+
+```
+yarn run build && yarn run export
+```
+
+directory `out/` now contains the statically built page.
