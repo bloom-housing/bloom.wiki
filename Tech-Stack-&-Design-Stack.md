@@ -12,7 +12,7 @@ Building with Bloom requires the following expertise:
 * Storybook
 * Netlify - Deployment
 
-**Backend **
+**Backend**
 * NestJs
 * NodeJs
 * Postgres
@@ -21,7 +21,7 @@ Building with Bloom requires the following expertise:
 * Heroku - Deployment
 * Redis
 
-**Other Tools **
+**Other Tools**
 * Yarn - Package Management 
 * Cloudinary 
 * Sendgrid - Email 
