@@ -1,0 +1,47 @@
+Building with Bloom requires the following expertise:
+
+# Tech Stack
+
+**Front End**
+* NextJs 
+* React 
+* Typescript
+* Tailwind CSS
+* Cypress
+* React Testing Library
+* Storybook
+* Netlify - Deployment
+
+**Backend **
+* NestJs
+* NodeJs
+* Postgres
+* TypeORM
+* Swagger/OAS3 
+* Heroku - Deployment
+* Redis
+
+**Other Tools **
+* Yarn - Package Management 
+* Cloudinary 
+* Sendgrid - Email 
+* CircleCI 
+* Github actions/workflows
+* Google Analytics - Analytics
+
+# Design Stack
+
+**User Research**
+* User Interviews (Google Docs)
+* Interview Transcripts (Rev.com)
+* Research Synthesis (Google Sheets)
+* Stakeholder Workshops (Miro)
+* User Analytics (Google Tag Manager/Analytics)
+
+**UI/UX/Component Design**
+* User Flows (FigJam)
+* Component Inventory (Google Sheets)
+* Component Design (Figma)
+* Component Governance Workflow (GitHub Issues)
+* Design System (Figma Libraries/Tailwind/Storybook)
+* Accessibility Testing (WAVE/Axe/Figma)
