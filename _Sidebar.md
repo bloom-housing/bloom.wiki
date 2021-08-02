@@ -10,3 +10,6 @@
 ## Deployment
 * [Frontend Apps](https://github.com/bloom-housing/bloom/blob/master/docs/DeployAppsNetlify.md)
 * [Backend](https://github.com/bloom-housing/bloom/blob/master/docs/DeployServicesHeroku.md)
+
+## Contributing
+* [Contributing](https://github.com/bloom-housing/bloom/wiki/Contributing)
