@@ -1,7 +1,7 @@
 ## Overview
 * [Overview Diagram](https://github.com/bloom-housing/bloom/wiki/Overview)
 * [Tech Stack & Design Stack](https://github.com/bloom-housing/bloom/wiki/Tech-Stack-&-Design-Stack)
-* [Frontend Glossary of Terms & Documentation](https://github.com/bloom-housing/bloom/wiki/Frontend---Glossary-of-Terms-and-Documentation)
+* [Frontend Glossary of Terms & Documentation](https://github.com/bloom-housing/bloom/wiki/Frontend---Glossary-of-Terms-&-Documentation)
 
 ## Setup
 * [Backend](https://github.com/bloom-housing/bloom/wiki/Setup#nestjs-backend)
