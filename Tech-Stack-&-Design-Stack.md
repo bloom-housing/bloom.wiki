@@ -24,11 +24,12 @@ Building with Bloom requires the following expertise:
 
 **Other Tools**
 * Yarn - Package Management 
-* Cloudinary 
+* Cloudinary - Asset Delivery
 * Sendgrid - Email 
 * CircleCI 
 * Github actions/workflows
 * Google Analytics - Analytics
+* Google Translate API
 
 # Design Stack
 
