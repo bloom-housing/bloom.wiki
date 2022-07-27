@@ -14,6 +14,7 @@
 
 ## Release
 * [Core Release](https://github.com/bloom-housing/bloom/wiki/Core-Release)
+* [HBA Release](https://github.com/bloom-housing/bloom/wiki/HBA-Core-Update-&-Deployment)
 
 ## Contributing
 * [Contributing](https://github.com/bloom-housing/bloom/wiki/Contributing)
