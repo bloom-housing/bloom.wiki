@@ -14,5 +14,6 @@
 3. Using lerna, version bump and publish the core packages to NPM
 
 ### Post Release
-1. Since we want to dev's versions to be sequential from the new release, create a branch from master with the naming convention yyyy-mm-dd-sync-master
+1. Since we want to dev's versions to be sequential from the new release, create a branch from dev with the naming convention yyyy-mm-dd-sync-master
+2. Sync master to this branch
 2. Open a PR with this branch to merge into core dev and merge
