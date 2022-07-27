@@ -12,5 +12,8 @@
 * [Frontend Apps](https://github.com/bloom-housing/bloom/blob/master/docs/DeployAppsNetlify.md)
 * [Backend](https://github.com/bloom-housing/bloom/blob/master/docs/DeployServicesHeroku.md)
 
+## Release
+* [Core Release](https://github.com/bloom-housing/bloom/wiki/Core-Release)
+
 ## Contributing
 * [Contributing](https://github.com/bloom-housing/bloom/wiki/Contributing)
