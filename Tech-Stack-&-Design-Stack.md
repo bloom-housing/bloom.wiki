@@ -21,6 +21,7 @@ Building with Bloom requires the following expertise:
 * Swagger/OAS3 
 * Heroku - Deployment
 * Redis
+* Nginx - Reverse Proxy Cache
 
 **Other Tools**
 * Yarn - Package Management 
