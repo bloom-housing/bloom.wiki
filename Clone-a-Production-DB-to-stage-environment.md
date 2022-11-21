@@ -14,6 +14,7 @@ The best way to properly test a change before a production release is to test in
 ![image](https://user-images.githubusercontent.com/42942267/203090990-05f445df-aa51-464b-8c38-a3799d95f0b2.png)
 
 2. In the drawer you can now attach the database to the stage environment. It will assign a different color to staging.
+
 ![image](https://user-images.githubusercontent.com/42942267/203091071-20d1655e-35c0-4d80-9163-540a91bd7207.png)
 
 ### Promote the new DB in staging
@@ -32,5 +33,5 @@ heroku pg:promote HEROKU_POSTGRESQL_<color>_URL --app hba-0-3-alameda-staging
 
 ![image](https://user-images.githubusercontent.com/42942267/203095976-1c9f6f78-6c36-4b52-9ed5-bf1a94befe46.png)
 
-3. In the Console that opens up run this command: `yarn db:migration:run`
+3. In the Console that opens up run this command: `yarn db:migration:run`. It will output the progress of the migrations so make note that it can fail and will output the errors.
  
